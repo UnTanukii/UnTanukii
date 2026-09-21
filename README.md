@@ -51,7 +51,6 @@
 &nbsp;
 [![VSCode](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com)
 &nbsp;
-<br>
 [![Figma](https://skillicons.dev/icons?i=figma)](https://figma.com/)
 &nbsp;
 [![Photoshop](https://skillicons.dev/icons?i=photoshop)](https://adobe.com/products/photoshop.html)
