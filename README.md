@@ -1,4 +1,4 @@
-# Hi there, I'm **tanukii** 👋
+# Hi there, I'm **[tanukii](https://untanukii.tech)** 👋
 
 - 🌟 I'm a young developer with a passion for exploring all areas of tech, without a specific focus
 
